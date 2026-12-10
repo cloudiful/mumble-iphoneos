@@ -340,3 +340,9 @@
 "Hardware Echo Cancellation: Inactive (headphones recommended)" = "硬體回聲消除：未啟用（建議配戴耳機）";
 "Hardware Echo Cancellation: Available on built-in speaker" = "硬體回聲消除：機身擴音可用";
 "Hardware Echo Cancellation: Unavailable on this device (headphones recommended)" = "硬體回聲消除：此裝置不支援（建議配戴耳機）";
+"Custom" = "自訂";
+"Custom: %d kbit/s target, %d ms" = "自訂：目標 %d kbit/s，%d ms";
+"Target bitrate" = "目標位元率";
+"Target bitrate: %d kbit/s" = "目標位元率：%d kbit/s";
+"Audio per packet" = "每包音訊時長";
+"Maximum target: %d kbit/s. Codec and server limits may lower the bitrate." = "最高目標：%d kbit/s。編解碼器和伺服器限制可能降低位元率。";

@@ -84,6 +84,8 @@ NSNotificationName const MUAudioTransmissionModeDidChangeNotification = @"MUAudi
                                                                 [NSNumber numberWithBool:YES],     @"AudioPreprocessor",
                                                                 [NSNumber numberWithFloat:1.0f],   @"AudioMicBoost",
                                                                 @"balanced",                       @"AudioQualityKind",
+                                                                @48000,                            @"AudioQualityCustomBitrate",
+                                                                @2,                                @"AudioQualityCustomAudioPerPacket",
                                                                 [NSNumber numberWithBool:NO],      @"AudioSidetone",
                                                                 [NSNumber numberWithFloat:0.2f],   @"AudioSidetoneVolume",
                                                                 [NSNumber numberWithBool:YES],     @"AudioSpeakerPhoneMode",
@@ -284,6 +286,12 @@ NSNotificationName const MUAudioTransmissionModeDidChangeNotification = @"MUAudi
     } else if ([quality isEqualToString:@"high"]) {
         settings.quality = 96000;
         settings.audioPerPacket = 2;
+    } else if ([quality isEqualToString:@"custom"]) {
+        NSInteger duration = [defaults integerForKey:@"AudioQualityCustomAudioPerPacket"];
+        if (duration != 1 && duration != 2 && duration != 4 && duration != 6) duration = 2;
+        settings.audioPerPacket = (int)duration;
+        NSInteger bitrate = [defaults integerForKey:@"AudioQualityCustomBitrate"];
+        settings.quality = (int)MAX((NSInteger)8000, MIN(bitrate, (NSInteger)[MLAudio maximumTargetBitrateForAudioPerPacket:(int)duration]));
     } else {
         settings.quality = 48000;
         settings.audioPerPacket = 2;

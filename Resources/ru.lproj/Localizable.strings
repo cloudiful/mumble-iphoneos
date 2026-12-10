@@ -340,3 +340,9 @@
 "Hardware Echo Cancellation: Inactive (headphones recommended)" = "Аппаратное эхоподавление: Неактивно (рекомендуются наушники)";
 "Hardware Echo Cancellation: Available on built-in speaker" = "Аппаратное эхоподавление: Доступно на встроенном динамике";
 "Hardware Echo Cancellation: Unavailable on this device (headphones recommended)" = "Аппаратное эхоподавление: Недоступно на этом устройстве (рекомендуются наушники)";
+"Custom" = "Свои настройки";
+"Custom: %d kbit/s target, %d ms" = "Свои настройки: цель %d kbit/s, %d ms";
+"Target bitrate" = "Целевой битрейт";
+"Target bitrate: %d kbit/s" = "Целевой битрейт: %d kbit/s";
+"Audio per packet" = "Аудио в пакете";
+"Maximum target: %d kbit/s. Codec and server limits may lower the bitrate." = "Максимальная цель: %d kbit/s. Ограничения кодека и сервера могут снизить битрейт.";

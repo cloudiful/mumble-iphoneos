@@ -215,6 +215,7 @@ FOUNDATION_EXPORT NSNotificationName const MLAudioHardwareEchoCancellationDidCha
 - (void)stop;
 - (void)restart;
 - (void)readAudioSettings:(MLAudioSettings *)settings;
++ (int)maximumTargetBitrateForAudioPerPacket:(int)audioPerPacket;
 - (void)updateAudioSettings:(MLAudioSettings *)settings;
 - (void)syncSystemInputMute:(BOOL)muted;
 - (BOOL)isHardwareEchoCancellationAvailable;

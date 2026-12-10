@@ -340,3 +340,9 @@
 "Hardware Echo Cancellation: Inactive (headphones recommended)" = "Hardware Echo Cancellation: Inactive (headphones recommended)";
 "Hardware Echo Cancellation: Available on built-in speaker" = "Hardware Echo Cancellation: Available on built-in speaker";
 "Hardware Echo Cancellation: Unavailable on this device (headphones recommended)" = "Hardware Echo Cancellation: Unavailable on this device (headphones recommended)";
+"Custom" = "Custom";
+"Custom: %d kbit/s target, %d ms" = "Custom: %d kbit/s target, %d ms";
+"Target bitrate" = "Target bitrate";
+"Target bitrate: %d kbit/s" = "Target bitrate: %d kbit/s";
+"Audio per packet" = "Audio per packet";
+"Maximum target: %d kbit/s. Codec and server limits may lower the bitrate." = "Maximum target: %d kbit/s. Codec and server limits may lower the bitrate.";

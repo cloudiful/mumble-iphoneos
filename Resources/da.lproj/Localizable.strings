@@ -340,3 +340,9 @@
 "Hardware Echo Cancellation: Inactive (headphones recommended)" = "Hardware-ekkoreduktion: Inaktiv (hovedtelefoner anbefales)";
 "Hardware Echo Cancellation: Available on built-in speaker" = "Hardware-ekkoreduktion: Tilgængelig på indbygget højttaler";
 "Hardware Echo Cancellation: Unavailable on this device (headphones recommended)" = "Hardware-ekkoreduktion: Ikke tilgængelig på denne enhed (hovedtelefoner anbefales)";
+"Custom" = "Brugerdefineret";
+"Custom: %d kbit/s target, %d ms" = "Brugerdefineret: mål %d kbit/s, %d ms";
+"Target bitrate" = "Målbitrate";
+"Target bitrate: %d kbit/s" = "Målbitrate: %d kbit/s";
+"Audio per packet" = "Lyd pr. pakke";
+"Maximum target: %d kbit/s. Codec and server limits may lower the bitrate." = "Maksimalt mål: %d kbit/s. Codec- og servergrænser kan sænke bitraten.";
