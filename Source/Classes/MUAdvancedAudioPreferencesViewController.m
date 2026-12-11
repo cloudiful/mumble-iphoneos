@@ -205,7 +205,13 @@ static void *MUMicrophoneModeObservation = &MUMicrophoneModeObservation;
                 cell.detailTextLabel.text = NSLocalizedString(@"Low", nil);
             else if ([[defaults stringForKey:@"AudioQualityKind"] isEqualToString:@"high"])
                 cell.detailTextLabel.text = NSLocalizedString(@"High", nil);
-            else
+            else if ([[defaults stringForKey:@"AudioQualityKind"] isEqualToString:@"custom"]) {
+                NSInteger duration = [defaults integerForKey:@"AudioQualityCustomAudioPerPacket"];
+                if (duration != 1 && duration != 2 && duration != 4 && duration != 6) duration = 2;
+                NSInteger bitrate = [defaults integerForKey:@"AudioQualityCustomBitrate"];
+                bitrate = MAX((NSInteger)8000, MIN(bitrate, (NSInteger)[MLAudio maximumTargetBitrateForAudioPerPacket:(int)duration]));
+                cell.detailTextLabel.text = [NSString stringWithFormat:NSLocalizedString(@"Custom: %d kbit/s target, %d ms", nil), (int)(bitrate / 1000), (int)duration * 10];
+            } else
                 cell.detailTextLabel.text = NSLocalizedString(@"Balanced", nil);
             cell.selectionStyle = UITableViewCellSelectionStyleDefault;
         }

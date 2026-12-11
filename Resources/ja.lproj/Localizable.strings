@@ -340,3 +340,9 @@
 "Hardware Echo Cancellation: Inactive (headphones recommended)" = "ハードウェアエコー除去：無効（ヘッドホン推奨）";
 "Hardware Echo Cancellation: Available on built-in speaker" = "ハードウェアエコー除去：内蔵スピーカーで利用可能";
 "Hardware Echo Cancellation: Unavailable on this device (headphones recommended)" = "ハードウェアエコー除去：このデバイスでは非対応（ヘッドホン推奨）";
+"Custom" = "カスタム";
+"Custom: %d kbit/s target, %d ms" = "カスタム：目標 %d kbit/s、%d ms";
+"Target bitrate" = "目標ビットレート";
+"Target bitrate: %d kbit/s" = "目標ビットレート：%d kbit/s";
+"Audio per packet" = "パケットあたりの音声";
+"Maximum target: %d kbit/s. Codec and server limits may lower the bitrate." = "最大目標：%d kbit/s。コーデックとサーバーの制限によりビットレートが低下する場合があります。";

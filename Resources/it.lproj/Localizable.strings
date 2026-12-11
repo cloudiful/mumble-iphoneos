@@ -340,3 +340,9 @@
 "Hardware Echo Cancellation: Inactive (headphones recommended)" = "Cancellazione dell’eco hardware: Inattiva (cuffie consigliate)";
 "Hardware Echo Cancellation: Available on built-in speaker" = "Cancellazione dell’eco hardware: Disponibile sull’altoparlante integrato";
 "Hardware Echo Cancellation: Unavailable on this device (headphones recommended)" = "Cancellazione dell’eco hardware: Non disponibile su questo dispositivo (cuffie consigliate)";
+"Custom" = "Personalizzata";
+"Custom: %d kbit/s target, %d ms" = "Personalizzata: obiettivo %d kbit/s, %d ms";
+"Target bitrate" = "Bitrate obiettivo";
+"Target bitrate: %d kbit/s" = "Bitrate obiettivo: %d kbit/s";
+"Audio per packet" = "Audio per pacchetto";
+"Maximum target: %d kbit/s. Codec and server limits may lower the bitrate." = "Obiettivo massimo: %d kbit/s. I limiti del codec e del server possono ridurre il bitrate.";
